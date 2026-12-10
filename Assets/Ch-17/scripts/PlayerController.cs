@@ -15,14 +15,21 @@ public class PlayerController : MonoBehaviour
     private bool isGrounded;
     private bool canDoubleJump;
     private Rigidbody2D rb;
+    private Animator animator;
+
 
     // Start initialiseerd de Rigidbody2D component van de speler
     //Dit houd in dat hij de Rigidbody2D component van de speler ophaalt en opslaat in de variabele rb
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
+
     }
 
+    //Dit maakt gebruik van de raycasting methode om te controleren of de speler op de grond staat.
+    //Raycasting gebruikt een straal die vanaf een specifiek punt om te kijken of hij iets raakt.
+    //In dit geval wordt de staal naar beneden gericht om te kijken of de speler de grond raakt.
     void Update()
     {
         // behandelt de horizontale beweging van de speler
@@ -34,8 +41,12 @@ public class PlayerController : MonoBehaviour
         if (Input.GetButtonDown("Jump") && (isGrounded || canDoubleJump))
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            canDoubleJump = isGrounded; // True on first jump, false on second jump
+            canDoubleJump = isGrounded; // True bij de eerste jump, false bij de tweede jump
         }
+
+        animator.SetFloat("Speed", Mathf.Abs(moveInput));
+        animator.SetBool("IsGrounded", isGrounded);
+
     }
 
     void OnCollisionEnter2D(Collision2D collision)
