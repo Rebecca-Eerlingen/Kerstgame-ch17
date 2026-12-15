@@ -262,14 +262,100 @@ h1 {
 
 .addition-image {
     position: relative;
-    min-height: 220px;
+    min-height: 300px;
     aspect-ratio: 16 / 5;
     overflow: hidden;
-    display: grid;
-    place-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 1.5rem;
     border-radius: 0.75rem;
-    background: #222;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/051/214/767/non_2x/winter-pixel-landscape-retro-2d-game-background-with-snowy-mountains-and-forest-snowy-landscape-with-frozen-lake-winter-panorama-vector.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.addition-login-panel {
+    width: min(100%, 275px);
+    padding: 1.1rem;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 0.75rem;
+    background: rgba(15, 23, 42, 0.94)
+}
+
+.addition-image-label {
+    margin-bottom: 0.45rem;
+    color: #e3e3e3;
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.addition-login-panel h2 {
+    margin-bottom: 0.8rem;
     color: #fff;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.addition-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.addition-form label {
+    color: #f8fafc;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.addition-form input {
+    width: 100%;
+    min-height: 2.4rem;
+    margin-bottom: 0.25rem;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.35rem;
+    background: #fff;
+    color: #172033;
+    font: inherit;
+}
+
+.addition-form input::placeholder {
+    color: #64748b;
+}
+
+.addition-form input:focus-visible {
+    outline: 2px solid #b8b8b8;
+    outline-offset: 2px;
+}
+
+.addition-form button {
+    min-height: 2.4rem;
+    margin-top: 0.25rem;
+    border: 1px solid #aaaaaa;
+    border-radius: 0.35rem;
+    background: #b8b8b8;
+    color: #172033;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 160ms ease, color 160ms ease;
+}
+
+.addition-form button:hover {
+    background: #b8b8b8;
+    color: #172033;
+}
+
+.addition-sprite {
+    position: absolute;
+    transform: scaleX(-1);
+    right: 1.25rem;
+    bottom: 4.6rem;
+    width: 128px;
+    height: 128px;
+    image-rendering: pixelated;
 }
 
 .addition-start-button {
@@ -278,9 +364,9 @@ h1 {
     bottom: 1.25rem;
     z-index: 1;
     padding: 0.8rem 1.2rem;
-    border: 1px solid #fff;
+    border: 1px solid #aaaaaa;
     border-radius: 0.35rem;
-    background: #fff;
+    background: #b8b8b8;
     color: #222;
     font: inherit;
     font-size: 0.9rem;
@@ -343,7 +429,8 @@ h1 {
     }
 
     .addition-image {
-        aspect-ratio: 4 / 3;
+        aspect-ratio: auto;
+        padding: 1.25rem 1.25rem 7rem;
     }
 
     .additions {
@@ -370,4 +457,5 @@ h1 {
     main {
         width: min(100% - 2rem, 1100px);
     }
+
 }

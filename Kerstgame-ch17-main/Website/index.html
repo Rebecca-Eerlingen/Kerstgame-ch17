@@ -14,6 +14,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#bestemmingen">Bestemmingen</a></li>
                 <li><a href="#reisinspiratie">Reisinspiratie</a></li>
+                <li><a href="#account">Account</a></li>
                 <li><a href="#over-ons">Over ons</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -75,8 +76,19 @@
             </div>
             <div class="inner">
                 <div class="addition-image">
-                    <span class="addition-image-label">Image placeholder</span>
-                    <button class="addition-start-button" type="button">Start</button>
+                    <div class="addition-login-panel">
+                        <p class="addition-image-label">Maak een account aan en login, zodat je voortgang niet verloren gaat.</p>
+                        <h2>Login</h2>
+                        <form class="addition-form" action="login.html" method="get">
+                            <label for="login-email">E-mailadres</label>
+                            <input id="login-email" type="email" name="email" placeholder="ik@voorbeeld.nl" required>
+                            <label for="login-password">Wachtwoord</label>
+                            <input id="login-password" type="password" name="password" placeholder="Je wachtwoord" required>
+                            <button type="submit">Inloggen</button>
+                        </form>
+                    </div>
+                    <canvas class="addition-sprite" width="32" height="32" aria-hidden="true"></canvas>
+                    <button class="addition-start-button" type="button">BEGIN</button>
                 </div>
             </div>
         </section>
@@ -88,5 +100,7 @@
         <a href="tel:+31123456789">Bel ons</a>
         <a href="mailto:info@example.com">info@example.com</a>
     </footer>
+</body>
+    <script src="script.js"></script>
 </body>
 </html>
