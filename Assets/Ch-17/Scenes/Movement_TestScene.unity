@@ -391,7 +391,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.257833, y: -0.6670912}
+  m_Offset: {x: -2.3027, y: -0.6670912}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -401,7 +401,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.028512, y: 0.50889003}
+  m_Size: {x: 21.90797, y: 0.50889003}
   m_EdgeRadius: 0
 --- !u!1 &2106756544
 GameObject:

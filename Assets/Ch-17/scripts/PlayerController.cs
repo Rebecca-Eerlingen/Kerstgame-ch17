@@ -9,6 +9,7 @@ public class PlayerController : MonoBehaviour
     // JumpForce bepaalt de kracht waarmee de speler springt
     // canDoubleJump bestaat, zodat de speler een dubbele sprong kan maken
     // RunSpeed is de snelheid van de speler wanneer hij rent
+    // animator is de Animator component van de speler, om animaties af te spelen
     public float moveSpeed = 5f;
     public float runSpeed = 9f;
     public float jumpForce = 5f;
@@ -18,8 +19,8 @@ public class PlayerController : MonoBehaviour
     private Animator animator;
 
 
-    // Start initialiseerd de Rigidbody2D component van de speler
-    //Dit houd in dat hij de Rigidbody2D component van de speler ophaalt en opslaat in de variabele rb
+    // GetComponent haalt de componenten van het object op, dit word in een variabele opgeslagen.
+    // In dit geval de Rigidbody2D en Animator componenten.
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -44,6 +45,7 @@ public class PlayerController : MonoBehaviour
             canDoubleJump = isGrounded; // True bij de eerste jump, false bij de tweede jump
         }
 
+        // Update de animator parameters, zodat de juiste animaties worden afgespeeld
         animator.SetFloat("Speed", Mathf.Abs(moveInput));
         animator.SetBool("IsGrounded", isGrounded);
 
